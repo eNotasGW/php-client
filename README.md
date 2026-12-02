@@ -1,5 +1,9 @@
 # eNotas GW PHP client
 
+> **O eNotas Gateway agora é Nota Gateway.** A documentação está em [docs.notagateway.com.br](https://docs.notagateway.com.br).
+>
+> Exemplos atualizados de uso da API (curl, Node.js, Python, PHP e .NET) estão em [NotaGateway/notagateway-exemplos-api](https://github.com/NotaGateway/notagateway-exemplos-api).
+
 Client escrito na linguagem PHP da API do eNotas Gateway, plataforma de emissão automática de nota fiscal eletrônica de serviço (NFS-e), Produto (NF-e) e Consumidor (NFC-e).
 
 ***Atenção: Esta biblioteca deve ser utilizada para a emissão de NFS-e (Nota fiscal de Serviço), caso você deseje emitir NF-e (Nota Fiscal de Produto) ou NFC-e (Nota Fiscal ao Consumidor) utilize a [bilioteca php-client-v2](https://github.com/eNotasGW/php-client-v2)***
@@ -7,12 +11,12 @@ Client escrito na linguagem PHP da API do eNotas Gateway, plataforma de emissão
 ## Documentação
 
 Abaixo disponibilizamos as documentações oficiais do eNotas Gateway para consulta:
-* [Documentação de conceitos para utilização da API do eNotas GW](https://docs.enotasgw.com.br/docs)
-* [Documentação referencial dos endpoints da API do eNotas GW](https://docs.enotasgw.com.br/v1/reference)
+* [Documentação de conceitos para utilização da API do eNotas GW](https://docs.notagateway.com.br/docs/sobre-a-api)
+* [Documentação referencial dos endpoints da API do eNotas GW](https://docs.notagateway.com.br/reference/nfse-intro)
 * [Swagger dos endpoints da API V1 do eNotas GW](http://app.enotasgw.com.br/docs)
 
 Além disso também consideramos que seja muito importante que você entenda como é o fluxo geral para a emissão de uma nota fiscal, para isso leia a documentação a seguir:
-* [Fluxo Geral para a emissão de uma nota fiscal](https://docs.enotasgw.com.br/docs/fluxo-geral)
+* [Fluxo Geral para a emissão de uma nota fiscal](https://docs.notagateway.com.br/docs/fluxo-geral)
 
 ## Instalação eNotas GW PHP client
 
@@ -31,8 +35,8 @@ Para instalar através do composer, basta utilizar o comando:
 
 Após baixar os arquivos disponibilizados aqui, basta que você copie estes arquivos para a pasta da sua aplicação e faça referência à classe eNotasGW.php e, além disso você também precisará de duas informações:
 
-* [API Key](https://docs.enotasgw.com.br/v1/docs/como-obter-a-sua-api-key)
-* [Id da Empresa](https://docs.enotasgw.com.br/v1/docs/como-obter-o-id-da-empresa)
+* [API Key](https://docs.notagateway.com.br/docs/como-obter-a-sua-api-key)
+* [Id da Empresa](https://docs.notagateway.com.br/docs/como-obter-o-id-da-empresa)
 
 
 
@@ -87,54 +91,54 @@ Ou se preferir, você pode ir diretamente para o arquivo que desejar, também fo
 	- [Emitindo uma nota fiscal](samples/emissao.php)
 
 - Documentação
-	- [Saiba mais sobre os campos da emissão de uma nota fiscal - Documentação](https://docs.enotasgw.com.br/v1/reference#emissao-de-nota-fiscal)
+	- [Saiba mais sobre os campos da emissão de uma nota fiscal - Documentação](https://docs.notagateway.com.br/reference/emissao-de-nota-fiscal)
 	
 #### Cancelamento de uma nota fiscal emitida
 - Arquivo de Exemplo
 	- [Cancelando uma nota fiscal emitida](samples/cancelamento.php)
 	
 - Documentação
-	- [Saiba mais sobre os campos de cancelamento de uma nota fiscal utilizando o Id Interno](https://docs.enotasgw.com.br/v1/reference#cancelar-nota-fiscal)
-	- [Saiba mais sobre os campos de cancelamento de uma nota fiscal utilizando o Id Externo](https://docs.enotasgw.com.br/v1/reference#cancelar-nota-fiscal-por-id-externo)
+	- [Saiba mais sobre os campos de cancelamento de uma nota fiscal utilizando o Id Interno](https://docs.notagateway.com.br/reference/cancelar-nota-fiscal)
+	- [Saiba mais sobre os campos de cancelamento de uma nota fiscal utilizando o Id Externo](https://docs.notagateway.com.br/reference/cancelar-nota-fiscal-por-id-externo)
 	
 #### Consultar uma nota fiscal
 - Arquivo de Exemplo
 	- [Consultando uma nota fiscal - Arquivo de exemplo](samples/consulta.php)
 	
 - Documentação
-	- [Saiba mais sobre os campos de consultar uma nota fiscal utilizando o Id Interno](https://docs.enotasgw.com.br/v1/reference#empresasempresaidnfesnfeid)
-	- [Saiba mais sobre os campos de consultar uma nota fiscal utilizando o Id Externo](https://docs.enotasgw.com.br/v1/reference#consultar-nota-fiscal-por-id-externo-identificador-externo)
+	- [Saiba mais sobre os campos de consultar uma nota fiscal utilizando o Id Interno](https://docs.notagateway.com.br/reference/empresasempresaidnfesnfeid)
+	- [Saiba mais sobre os campos de consultar uma nota fiscal utilizando o Id Externo](https://docs.notagateway.com.br/reference/consultar-nota-fiscal-por-id-externo-identificador-externo)
 	
 #### Fazer o download de uma nota fiscal emitida
 - Arquivo de Exemplo
 	- [Baixando o PDF de uma nota fiscal emitida - Arquivo de exemplo](samples/downloadPdf.php)
 	
 - Documentação
-	- [Saiba mais sobre os campos para baixar o PDF de uma nota fiscal utilizando o Id Interno](https://docs.enotasgw.com.br/v1/reference#download-do-pdf)
-	- [Saiba mais sobre os campos para baixar o PDF de uma nota fiscal utilizando o Id Externo](https://docs.enotasgw.com.br/v1/reference#download-do-pdf-por-idexterno)
+	- [Saiba mais sobre os campos para baixar o PDF de uma nota fiscal utilizando o Id Interno](https://docs.notagateway.com.br/reference/download-do-pdf)
+	- [Saiba mais sobre os campos para baixar o PDF de uma nota fiscal utilizando o Id Externo](https://docs.notagateway.com.br/reference/download-do-pdf-por-idexterno)
 	
 #### Fazer o download do XML de uma nota fiscal emitida
 - Arquivo de Exemplo
 	- [Baixando o XML uma nota fiscal emitida](samples/downloadXml.php)
 	
 - Documentação
-	- [Saiba mais sobre os campos para baixar o XML de uma nota fiscal utilizando o Id Interno](https://docs.enotasgw.com.br/v1/reference#download-do-xml-da-nota-fiscal)
-	- [Saiba mais sobre os campos para baixar o XML de uma nota fiscal utilizando o Id Externo](https://docs.enotasgw.com.br/v1/reference#download-do-xml-por-id-externo)
+	- [Saiba mais sobre os campos para baixar o XML de uma nota fiscal utilizando o Id Interno](https://docs.notagateway.com.br/reference/download-do-xml-da-nota-fiscal)
+	- [Saiba mais sobre os campos para baixar o XML de uma nota fiscal utilizando o Id Externo](https://docs.notagateway.com.br/reference/download-do-xml-por-id-externo)
 
 #### Inserir ou atualizar uma empresa
 - [Inserir ou Atualizar uma empresa](samples/inserirAtualizarEmpresa.php)
-	- [Saiba mais sobre os campos para Inserir/Atualizar uma empresa](https://docs.enotasgw.com.br/v1/reference#incluir-empresa)
+	- [Saiba mais sobre os campos para Inserir/Atualizar uma empresa](https://docs.notagateway.com.br/reference/incluir-empresa)
 	
 #### Upload do certificado de uma empresa
 - Arquivo de Exemplo
 	- [Enviar o certificado de uma empresa](samples/uploadCertificadoEmpresa.php)
 	
 - Documentação
-	- [Saiba mais sobre os campos para vincular o certificado de uma empresa](https://docs.enotasgw.com.br/v1/reference#vincular-certificado-empresa)
+	- [Saiba mais sobre os campos para vincular o certificado de uma empresa](https://docs.notagateway.com.br/reference/vincular-certificado-empresa)
 	
 #### Upload do logo de uma empresa
 - Arquivo de Exemplo
 	- [Enviar o logo de uma empresa](samples/uploadLogoEmpresa.php)
 	
 - Documentação
-	- [Saiba mais sobre os campos para vincular o logo de uma empresa](https://docs.enotasgw.com.br/v1/reference#vincular-logotipo)
+	- [Saiba mais sobre os campos para vincular o logo de uma empresa](https://docs.notagateway.com.br/reference/vincular-logotipo)
